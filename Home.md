@@ -1,4 +1,4 @@
-Domain Model
-Menu Settings
-Program Configuration
+* Domain Model
+* Menu Settings
+* Program Configuration
 
